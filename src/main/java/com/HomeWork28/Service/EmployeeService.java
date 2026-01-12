@@ -1,4 +1,4 @@
-package com.HomeWork28.Service;
+package com.HomeWork28.service;
 
 import java.util.ArrayList;
 import java.util.Comparator;
